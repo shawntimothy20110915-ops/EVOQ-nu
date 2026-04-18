@@ -1,0 +1,2864 @@
+[
+  {
+    "id": "5761069c-d134-4ac2-a4ee-dd6d1d8650d8",
+    "title": "EVOQ-rare_event_capture-water",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in water.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "water",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 55
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "09762af2-5aa3-49bc-bbaa-d2a9ad50998f",
+    "title": "EVOQ-hybrid_discovery-liquid_argon",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in liquid_argon.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "liquid_argon",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 50
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "1a5dcfd0-10c2-4335-bacf-3125550def8c",
+    "title": "EVOQ-hybrid_discovery-ice",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in ice.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "ice",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 81
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "dc8ff12a-136f-4fca-a0f1-9bbd4059f6df",
+    "title": "EVOQ-hybrid_discovery-scintillator",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in scintillator.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "scintillator",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 44
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "41c5c9a7-cee8-4d28-973f-5cee26cc3b84",
+    "title": "EVOQ-rare_event_capture-ice",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in ice.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "ice",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 50
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "4d7ec8cd-396a-4378-8228-6fdcfad7ecdc",
+    "title": "EVOQ-rare_event_capture-water",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in water.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "water",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 95
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "3d55f8e0-0592-4e32-ba9a-734b90ea240c",
+    "title": "EVOQ-hybrid_discovery-hybrid",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in hybrid.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "hybrid",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 45
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "653c1d89-b90c-4c6f-bb1a-f36495669882",
+    "title": "EVOQ-hybrid_discovery-water",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in water.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "water",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 42
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "d35c2743-a8e9-435c-b5e7-fa6d02dfa24c",
+    "title": "EVOQ-hybrid_discovery-water",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in water.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "water",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 90
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "4c742598-995a-472c-a69c-c29d9a5549e8",
+    "title": "EVOQ-rare_event_capture-hybrid",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in hybrid.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "hybrid",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 92
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "aa024d84-fa8d-4c58-a248-ff537f2f0101",
+    "title": "EVOQ-hybrid_discovery-hybrid",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in hybrid.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "hybrid",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 91
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "7c8515c3-f6b4-43c0-b6e3-37d260b16380",
+    "title": "EVOQ-rare_event_capture-scintillator",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in scintillator.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "scintillator",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 46
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.8,
+      "modality_diversity": 0.75,
+      "overall": 0.79
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f38e4946-f391-47f7-80cd-1cecbf871d81",
+    "title": "EVOQ-rare_event_capture-liquid_argon",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in liquid_argon.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "liquid_argon",
+      "budget": "medium",
+      "background": "low",
+      "novelty_priority": 63
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "b223aada-da12-42f6-9bd6-8fc6ccf80ea9",
+    "title": "EVOQ-supernova_burst-scintillator",
+    "summary": "A living detector ecosystem optimized for supernova_burst in scintillator.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "supernova_burst",
+      "medium": "scintillator",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 81
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "24eb298c-b9c6-4e67-ab74-d83c3058a218",
+    "title": "EVOQ-rare_event_capture-ice",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in ice.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "ice",
+      "budget": "medium",
+      "background": "low",
+      "novelty_priority": 56
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "b7f4b45e-b2d3-44f8-adc5-bef7e3522832",
+    "title": "EVOQ-directional_reconstruction-hybrid",
+    "summary": "A living detector ecosystem optimized for directional_reconstruction in hybrid.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "directional_reconstruction",
+      "medium": "hybrid",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 46
+    },
+    "species": [
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Directional Timing Membrane",
+        "role": "directionality organ",
+        "modality": "optical",
+        "density": "layered",
+        "description": "Fast timing layer specialized for directional inference."
+      }
+    ],
+    "morph_modes": [
+      "directional_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors, Directional Timing Membrane.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "b2fd8f02-adde-4094-bfa1-c97234c78710",
+    "title": "EVOQ-supernova_burst-hybrid",
+    "summary": "A living detector ecosystem optimized for supernova_burst in hybrid.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "supernova_burst",
+      "medium": "hybrid",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 54
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f5f7e239-28f5-4950-bd49-a90c6145f73d",
+    "title": "EVOQ-rare_event_capture-liquid_argon",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "liquid_argon",
+      "budget": "high",
+      "background": "low",
+      "novelty_priority": 53
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "055a959e-f1c9-4c8a-8b24-f73b2db62ab0",
+    "title": "EVOQ-rare_event_capture-scintillator",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in scintillator.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "scintillator",
+      "budget": "high",
+      "background": "low",
+      "novelty_priority": 48
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "3daaf349-16af-41f1-b3e1-204379e66740",
+    "title": "EVOQ-directional_reconstruction-scintillator",
+    "summary": "A living detector ecosystem optimized for directional_reconstruction in scintillator.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "directional_reconstruction",
+      "medium": "scintillator",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 78
+    },
+    "species": [
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Directional Timing Membrane",
+        "role": "directionality organ",
+        "modality": "optical",
+        "density": "layered",
+        "description": "Fast timing layer specialized for directional inference."
+      }
+    ],
+    "morph_modes": [
+      "directional_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors, Directional Timing Membrane.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "e974fc76-f49f-4841-a8af-e29282426928",
+    "title": "EVOQ-supernova_burst-water",
+    "summary": "A living detector ecosystem optimized for supernova_burst in water.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "supernova_burst",
+      "medium": "water",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 50
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "5293bd11-d316-458c-bba1-5aedbef728cb",
+    "title": "EVOQ-hybrid_discovery-liquid_argon",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "liquid_argon",
+      "budget": "low",
+      "background": "medium",
+      "novelty_priority": 82
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f131c689-3533-4429-aa1d-0eaf4dbe2d0e",
+    "title": "EVOQ-hybrid_discovery-ice",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in ice.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "ice",
+      "budget": "medium",
+      "background": "medium",
+      "novelty_priority": 92
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "464b923c-bc08-4b91-b095-bd8093368007",
+    "title": "EVOQ-hybrid_discovery-water",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in water.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "water",
+      "budget": "high",
+      "background": "medium",
+      "novelty_priority": 50
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "7d2d81f9-bb69-4c0d-947f-5b62a9e1ff91",
+    "title": "EVOQ-rare_event_capture-ice",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in ice.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "ice",
+      "budget": "low",
+      "background": "low",
+      "novelty_priority": 95
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "ed8616c2-d5a0-4de3-9dab-44967db00976",
+    "title": "EVOQ-hybrid_discovery-ice",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in ice.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "ice",
+      "budget": "medium",
+      "background": "low",
+      "novelty_priority": 67
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "7fb0fcc3-5e46-4154-857e-35ab57b21888",
+    "title": "EVOQ-supernova_burst-ice",
+    "summary": "A living detector ecosystem optimized for supernova_burst in ice.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "supernova_burst",
+      "medium": "ice",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 76
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "5a0d2652-db93-4656-94b6-6fb239f033d4",
+    "title": "EVOQ-directional_reconstruction-water",
+    "summary": "A living detector ecosystem optimized for directional_reconstruction in water.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "directional_reconstruction",
+      "medium": "water",
+      "budget": "low",
+      "background": "high",
+      "novelty_priority": 50
+    },
+    "species": [
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Directional Timing Membrane",
+        "role": "directionality organ",
+        "modality": "optical",
+        "density": "layered",
+        "description": "Fast timing layer specialized for directional inference."
+      }
+    ],
+    "morph_modes": [
+      "directional_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors, Directional Timing Membrane.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "8c0e17ca-a63b-47dc-bb1c-3a142141e8de",
+    "title": "EVOQ-rare_event_capture-liquid_argon",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "liquid_argon",
+      "budget": "low",
+      "background": "medium",
+      "novelty_priority": 77
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "30353ee0-3962-4318-bda6-19c7e6dcdd56",
+    "title": "EVOQ-supernova_burst-scintillator",
+    "summary": "A living detector ecosystem optimized for supernova_burst in scintillator.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "supernova_burst",
+      "medium": "scintillator",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 80
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "ae38350d-d902-4ef9-881d-1e2786d71382",
+    "title": "EVOQ-directional_reconstruction-liquid_argon",
+    "summary": "A living detector ecosystem optimized for directional_reconstruction in liquid_argon.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "directional_reconstruction",
+      "medium": "liquid_argon",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 73
+    },
+    "species": [
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      },
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Directional Timing Membrane",
+        "role": "directionality organ",
+        "modality": "optical",
+        "density": "layered",
+        "description": "Fast timing layer specialized for directional inference."
+      }
+    ],
+    "morph_modes": [
+      "directional_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Optical Resolver Core, Adaptive Veto Lattice, Calibration Memory Corridors, Directional Timing Membrane.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f4afccb0-d40e-4d74-a6ea-842c5e8d093e",
+    "title": "EVOQ-background_rejection-hybrid",
+    "summary": "A living detector ecosystem optimized for background_rejection in hybrid.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "background_rejection",
+      "medium": "hybrid",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 58
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f3d6fc67-325c-470b-955a-f07165ff7ffa",
+    "title": "EVOQ-rare_event_capture-hybrid",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in hybrid.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "hybrid",
+      "budget": "low",
+      "background": "low",
+      "novelty_priority": 44
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "4fa9d0c9-5a15-48a7-b79d-98a2b96d3a31",
+    "title": "EVOQ-hybrid_discovery-liquid_argon",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in liquid_argon.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "liquid_argon",
+      "budget": "medium",
+      "background": "medium",
+      "novelty_priority": 77
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "828aaef2-7f6d-46ec-9761-6410f949cc2c",
+    "title": "EVOQ-supernova_burst-ice",
+    "summary": "A living detector ecosystem optimized for supernova_burst in ice.",
+    "input": {
+      "energy_band": "TeV-PeV",
+      "physics_goal": "supernova_burst",
+      "medium": "ice",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 95
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "a8f2bfc7-e5a1-4c4b-8f87-f405d8cf4e46",
+    "title": "EVOQ-hybrid_discovery-liquid_argon",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "liquid_argon",
+      "budget": "medium",
+      "background": "medium",
+      "novelty_priority": 95
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "b5088084-2ad6-46ed-80be-30c4d67a2f96",
+    "title": "EVOQ-hybrid_discovery-liquid_argon",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in liquid_argon.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "liquid_argon",
+      "budget": "low",
+      "background": "low",
+      "novelty_priority": 45
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "28fbe2ff-38d9-4002-af24-328d2605bbdf",
+    "title": "EVOQ-supernova_burst-hybrid",
+    "summary": "A living detector ecosystem optimized for supernova_burst in hybrid.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "supernova_burst",
+      "medium": "hybrid",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 41
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "a98b2d6e-e222-4731-87ae-5476e5a95860",
+    "title": "EVOQ-rare_event_capture-hybrid",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in hybrid.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "hybrid",
+      "budget": "medium",
+      "background": "low",
+      "novelty_priority": 83
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "93deeea1-be5a-41be-8276-52a53bd61bdd",
+    "title": "EVOQ-supernova_burst-liquid_argon",
+    "summary": "A living detector ecosystem optimized for supernova_burst in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "supernova_burst",
+      "medium": "liquid_argon",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 82
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "8e65ffa8-2b4d-4dfa-beda-c40119b0af84",
+    "title": "EVOQ-rare_event_capture-ice",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in ice.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "ice",
+      "budget": "low",
+      "background": "medium",
+      "novelty_priority": 59
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "ae424342-ba5e-4ca1-8adf-98a481b739de",
+    "title": "EVOQ-rare_event_capture-water",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in water.",
+    "input": {
+      "energy_band": "GeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "water",
+      "budget": "high",
+      "background": "low",
+      "novelty_priority": 93
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "12406737-720f-469e-817b-e5150d515902",
+    "title": "EVOQ-supernova_burst-scintillator",
+    "summary": "A living detector ecosystem optimized for supernova_burst in scintillator.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "supernova_burst",
+      "medium": "scintillator",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 91
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      },
+      {
+        "name": "Burst Capture Nest",
+        "role": "burst specialist",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Low-threshold transient capture region."
+      }
+    ],
+    "morph_modes": [
+      "burst_mode",
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors, Burst Capture Nest.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "7239f5ce-8dd4-4990-9d82-d7bb9c6bee5f",
+    "title": "EVOQ-rare_event_capture-scintillator",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in scintillator.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "scintillator",
+      "budget": "high",
+      "background": "low",
+      "novelty_priority": 59
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "c11594cb-1283-47e1-aec2-b8db1ceb2eb2",
+    "title": "EVOQ-background_rejection-liquid_argon",
+    "summary": "A living detector ecosystem optimized for background_rejection in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "background_rejection",
+      "medium": "liquid_argon",
+      "budget": "high",
+      "background": "high",
+      "novelty_priority": 67
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "f9da1ef0-ad79-44e0-b672-e60a21816a4d",
+    "title": "EVOQ-background_rejection-liquid_argon",
+    "summary": "A living detector ecosystem optimized for background_rejection in liquid_argon.",
+    "input": {
+      "energy_band": "MeV",
+      "physics_goal": "background_rejection",
+      "medium": "liquid_argon",
+      "budget": "medium",
+      "background": "high",
+      "novelty_priority": 87
+    },
+    "species": [
+      {
+        "name": "Adaptive Veto Lattice",
+        "role": "immune shell",
+        "modality": "optical",
+        "density": "medium",
+        "description": "Background suppression structure for noisy regimes."
+      },
+      {
+        "name": "Calibration Memory Corridors",
+        "role": "memory tissue",
+        "modality": "calibration",
+        "density": "filament",
+        "description": "Tracks drift and local detector history."
+      }
+    ],
+    "morph_modes": [
+      "noise_defense_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Adaptive Veto Lattice, Calibration Memory Corridors.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.74,
+      "resilience": 0.8,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "7b01e868-ca49-4002-b19a-20db27b3eaaf",
+    "title": "EVOQ-rare_event_capture-liquid_argon",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in liquid_argon.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "liquid_argon",
+      "budget": "high",
+      "background": "medium",
+      "novelty_priority": 45
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "ac06d86d-cf74-4d1d-999e-2332387f7edf",
+    "title": "EVOQ-rare_event_capture-ice",
+    "summary": "A living detector ecosystem optimized for rare_event_capture in ice.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "rare_event_capture",
+      "medium": "ice",
+      "budget": "high",
+      "background": "low",
+      "novelty_priority": 61
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "a264f075-fa03-4d41-804b-a583476c59a6",
+    "title": "EVOQ-hybrid_discovery-ice",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in ice.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "ice",
+      "budget": "medium",
+      "background": "medium",
+      "novelty_priority": 51
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  },
+  {
+    "id": "034875ab-9764-478b-b432-868073614a21",
+    "title": "EVOQ-hybrid_discovery-hybrid",
+    "summary": "A living detector ecosystem optimized for hybrid_discovery in hybrid.",
+    "input": {
+      "energy_band": "EeV",
+      "physics_goal": "hybrid_discovery",
+      "medium": "hybrid",
+      "budget": "medium",
+      "background": "low",
+      "novelty_priority": 82
+    },
+    "species": [
+      {
+        "name": "Radio Scout Shell",
+        "role": "outer scout",
+        "modality": "radio",
+        "density": "sparse",
+        "description": "Long-range sparse sensing layer for early candidate detection."
+      },
+      {
+        "name": "Optical Resolver Core",
+        "role": "inner resolver",
+        "modality": "optical",
+        "density": "dense",
+        "description": "Dense timing and topology reconstruction core."
+      }
+    ],
+    "morph_modes": [
+      "rare_event_focus_mode"
+    ],
+    "life_cycle": {
+      "birth": "Deploy initial species set: Radio Scout Shell, Optical Resolver Core.",
+      "growth": "Expand the strongest scout and resolver regions after early trials.",
+      "adaptation": "Reweight calibration and veto behavior using observed event patterns.",
+      "aging": "Identify degraded or low-value regions and replace them with stronger species.",
+      "reproduction": "Carry top-performing traits into the next detector generation."
+    },
+    "scores": {
+      "feasibility": 0.78,
+      "novelty": 0.82,
+      "resilience": 0.7,
+      "modality_diversity": 0.5,
+      "overall": 0.7
+    },
+    "tradeoffs": [
+      "Higher novelty may reduce near-term build realism.",
+      "Dense cores improve reconstruction but increase complexity.",
+      "Multi-species ecosystems improve adaptability but raise coordination cost."
+    ]
+  }
+]

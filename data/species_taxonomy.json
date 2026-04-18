@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Radio Scout Shell",
+    "role": "outer scout",
+    "modality": "radio",
+    "density": "sparse",
+    "description": "Long-range sparse sensing layer for early candidate detection."
+  },
+  {
+    "name": "Optical Resolver Core",
+    "role": "inner resolver",
+    "modality": "optical",
+    "density": "dense",
+    "description": "Dense timing and topology reconstruction core."
+  },
+  {
+    "name": "Adaptive Veto Lattice",
+    "role": "immune shell",
+    "modality": "optical",
+    "density": "medium",
+    "description": "Background suppression structure for noisy regimes."
+  },
+  {
+    "name": "Calibration Memory Corridors",
+    "role": "memory tissue",
+    "modality": "calibration",
+    "density": "filament",
+    "description": "Tracks drift and local detector history."
+  },
+  {
+    "name": "Burst Capture Nest",
+    "role": "burst specialist",
+    "modality": "optical",
+    "density": "dense",
+    "description": "Low-threshold transient capture region."
+  },
+  {
+    "name": "Directional Timing Membrane",
+    "role": "directionality organ",
+    "modality": "optical",
+    "density": "layered",
+    "description": "Fast timing layer specialized for directional inference."
+  }
+]

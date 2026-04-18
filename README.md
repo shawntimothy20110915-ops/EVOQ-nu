@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EVOQ-ν
 
-## Getting Started
+EVOQ-ν is a polished scientific web app for generating living neutrino detector concepts. Users submit a structured brief, the app sends it through a server-side endpoint, and the returned concept is rendered as a premium research product.
 
-First, run the development server:
+## What’s included
+
+- Landing page with a cinematic scientific presentation
+- `/generate` page with a refined detector brief form
+- `/explorer` page powered by `data/designs.json`
+- `/teacher` page explaining the concept and architecture
+- `/results/[id]` pages for generated and seeded concepts
+- `app/api/generate/route.ts` proxy for the inference endpoint
+- Taxonomy enrichment from `data/species_taxonomy.json`
+
+## Local setup
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Create your local environment file:
+
+```bash
+cp .env.example .env.local
+```
+
+3. Set the required inference URL:
+
+```bash
+INFERENCE_API_URL=https://your-inference-endpoint.example.com
+```
+
+4. Start the app:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+If `INFERENCE_API_URL` is missing, the app still runs locally with a built-in fallback so the interface remains usable.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How the inference connection works
 
-## Learn More
+The browser never talks to the inference service directly. The flow is:
 
-To learn more about Next.js, take a look at the following resources:
+1. `/generate` submits detector input to `/api/generate`
+2. `app/api/generate/route.ts` reads `INFERENCE_API_URL`
+3. The route forwards the POST request to `${INFERENCE_API_URL}/predict`
+4. The response is normalized into the app’s detector ecosystem shape
+5. The results view renders title, summary, species cards, morph modes, lifecycle plan, score, and tradeoffs
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Data files
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [data/designs.json](/Users/shawntimothy/evoq-nu/data/designs.json) powers the explorer page and sample results.
+- [data/species_taxonomy.json](/Users/shawntimothy/evoq-nu/data/species_taxonomy.json) improves labels and taxonomy display when available.
 
-## Deploy on Vercel
+## Expected input
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The generate form submits this JSON schema:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```json
+{
+  "energy_band": "GeV",
+  "physics_goal": "hybrid_discovery",
+  "medium": "hybrid",
+  "budget": "medium",
+  "background": "medium",
+  "novelty_priority": 68
+}
+```
+
+## Verification
+
+These commands should pass locally:
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Deploying
+
+Deploy to Vercel as a standard Next.js app and set `INFERENCE_API_URL` in the project environment settings.
