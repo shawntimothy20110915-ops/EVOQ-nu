@@ -1,5 +1,9 @@
 # EVOQ-ν
 
+**Live demo:** https://evoqnu.vercel.app
+
+Sketch a neutrino detector in a minute, then see whether physics agrees. Built for Arbiter Hacks V1 (General track). Learned-model work continues on the `ml-model` branch; this branch runs the built-in generator plus the physics check.
+
 EVOQ-ν is a polished scientific web app for generating living neutrino detector concepts. Users submit a structured brief, the app sends it through a server-side endpoint, and the returned concept is rendered as a premium research product.
 
 ## What’s included
