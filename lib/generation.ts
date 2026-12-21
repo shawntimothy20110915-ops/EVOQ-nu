@@ -596,13 +596,12 @@ function buildFallbackDesign(
   source: DetectorEcosystem["meta"]["source"],
   options?: NormalizeOptions,
 ): DetectorEcosystem {
-  const noveltyDescriptor = getNoveltyDescriptor(input.novelty_priority);
 
   return {
     id: createDesignId(input),
     title: `EVOQ ${formatPhysicsGoalLabel(input.physics_goal)} ${formatMediumLabel(input.medium)}`,
-    summary: `A living detector ecosystem optimized for ${input.physics_goal} in ${input.medium}.`,
-    thesis: `This local fallback concept uses ${formatEnergyBandLabel(input.energy_band)}, ${formatBackgroundLabel(input.background).toLowerCase()} conditions, and a ${input.novelty_priority}/100 ${noveltyDescriptor.toLowerCase()} novelty setting to keep the product flow available when a remote result is not returned.`,
+    summary: `A detector concept for ${formatPhysicsGoalLabel(input.physics_goal).toLowerCase()} in ${formatMediumLabel(input.medium).toLowerCase()}.`,
+    thesis: `Built for the ${formatEnergyBandLabel(input.energy_band)} range with ${formatBackgroundLabel(input.background).toLowerCase()} and a ${input.novelty_priority}/100 novelty setting. The physics check below shows what it would actually see.`,
     input,
     species: buildSpecies(input),
     morph_modes: buildMorphModes(input),
@@ -632,10 +631,10 @@ function normalizeRawDesign(
         : `EVOQ ${formatPhysicsGoalLabel(input.physics_goal)} ${formatMediumLabel(input.medium)}`,
     summary:
       typeof design.summary === "string"
-        ? design.summary
-        : `A living detector ecosystem optimized for ${input.physics_goal} in ${input.medium}.`,
+        ? design.summary.replaceAll("_", " ")
+        : `A detector concept for ${formatPhysicsGoalLabel(input.physics_goal).toLowerCase()} in ${formatMediumLabel(input.medium).toLowerCase()}.`,
     thesis:
-      `This ecosystem is normalized from the live model schema and framed as a productized detector narrative for ${formatPhysicsGoalLabel(input.physics_goal).toLowerCase()}.`,
+      `Layers, operating modes and a build plan for ${formatPhysicsGoalLabel(input.physics_goal).toLowerCase()}, with a physics check below.`,
     input,
     species: normalizeRawSpecies(design.species),
     morph_modes: normalizeRawMorphModes(design.morph_modes),

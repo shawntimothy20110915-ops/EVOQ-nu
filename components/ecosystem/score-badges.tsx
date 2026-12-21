@@ -16,7 +16,7 @@ export function ScoreBadges({ scores }: { scores: ScoreProfile }) {
         Design scores
       </h2>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
+      <div className="mt-8 grid gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
         {scoreLabels.map((label) => (
           <article key={label} className="soft-panel p-5">
             <p className="scientific-label">{label.replaceAll("_", " ")}</p>

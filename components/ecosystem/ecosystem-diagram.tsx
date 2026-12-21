@@ -9,9 +9,9 @@ export function EcosystemDiagram({ design }: { design: DetectorEcosystem }) {
     <section className="panel p-7">
       <div className="flex items-center justify-between gap-4">
         <div>
-          <p className="eyebrow">Ecosystem Diagram</p>
+          <p className="eyebrow">Layout</p>
           <h2 className="mt-3 text-2xl font-semibold text-slate-900">
-            Layout
+            How the layers fit together
           </h2>
         </div>
         <span className="metric-chip">{formatMediumLabel(design.input.medium)}</span>

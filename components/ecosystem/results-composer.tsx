@@ -82,7 +82,7 @@ export function ResultsComposer({ design }: { design: DetectorEcosystem }) {
         initial={{ opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: "easeOut", delay: 0.05 }}
-        className="grid gap-8 xl:grid-cols-[1.05fr_0.95fr]"
+        className="grid gap-8"
       >
         <EcosystemDiagram design={design} />
         <ScoreBadges scores={design.scores} />
@@ -145,7 +145,7 @@ export function ResultsComposer({ design }: { design: DetectorEcosystem }) {
         initial={{ opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: "easeOut", delay: 0.2 }}
-        className="grid gap-8 xl:grid-cols-[1fr_1fr]"
+        className="grid gap-8 lg:grid-cols-2"
       >
         <LifecycleTimeline lifecyclePlan={design.lifecycle_plan} />
         <TradeoffList tradeoffs={design.tradeoffs} />
