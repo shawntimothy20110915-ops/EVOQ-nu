@@ -32,6 +32,7 @@ import type {
   ScoreProfile,
   TradeoffItem,
 } from "@/types/evoq";
+import { computeDetectorPhysics, sensitivityScore } from "@/lib/physics";
 
 const energyBandSet = new Set(energyBandOptions.map((option) => option.value));
 const physicsGoalSet = new Set(
@@ -425,13 +426,6 @@ export function parseDetectorInput(payload: unknown): DetectorInput {
 }
 
 function buildScores(input: DetectorInput): ScoreProfile {
-  const bandBonus = {
-    MeV: 8,
-    GeV: 14,
-    "TeV-PeV": 19,
-    EeV: 24,
-  }[input.energy_band];
-
   const buildabilityBase = {
     low: 84,
     medium: 74,
@@ -455,7 +449,7 @@ function buildScores(input: DetectorInput): ScoreProfile {
   const noveltyLift = Math.round(input.novelty_priority * 0.28);
 
   return {
-    sensitivity: clampScore(58 + bandBonus + noveltyLift),
+    sensitivity: sensitivityScore(computeDetectorPhysics(input)),
     buildability: clampScore(buildabilityBase + mediumModifier.buildability),
     cost_efficiency: clampScore(buildabilityBase + 8 - noveltyLift),
     novelty: clampScore(35 + noveltyLift + mediumModifier.novelty),

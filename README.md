@@ -52,6 +52,28 @@ The browser never talks to the inference service directly. The flow is:
 4. The response is normalized into the app’s detector ecosystem shape
 5. The results view renders title, summary, species cards, morph modes, lifecycle plan, score, and tradeoffs
 
+## Physics check
+
+Every result now carries a physics check computed in `lib/physics.ts`, so a design is judged by numbers, not adjectives.
+
+```mermaid
+flowchart LR
+  B[Brief: energy band, medium, budget, background, goal] --> M[Medium: index n, threshold, attenuation, target mass]
+  B --> S[Source: reactor / atmospheric / astrophysical / cosmogenic rate per kt-yr]
+  M --> R[Signal = rate x mass x efficiency]
+  S --> R
+  R --> Z[Z = S/sqrt(S+B), years to 5 sigma]
+  M --> C[Cherenkov angle, thresholds, Frank-Tamm photons/cm]
+  Z --> V[Verdict + sensitivity score]
+```
+
+- **Rates:** reactor inverse beta decay (3 GW core at 1 km, ~9e5 per kt-yr), atmospheric (~130 per kt-yr, Super-K), astrophysical (~8 per Gt-yr, IceCube HESE), cosmogenic (model range, marked assumed).
+- **Optics:** Cherenkov threshold `T = m(1/sqrt(1-1/n^2) - 1)`, angle `cos(theta) = 1/n`, Frank-Tamm yield `dN/dx = 2*pi*alpha*(1/l1 - 1/l2)*(1 - 1/n^2)`.
+- **Honest limits:** argon has no free protons for inverse beta decay; ice arrays trigger only above ~10 GeV. The check says so instead of inventing a score.
+- **Tests:** `npm test` checks the water thresholds (0.264 MeV electron, 54.6 MeV muon), ~330 photons/cm, Super-K's atmospheric rate and IceCube's astrophysical rate.
+
+These are estimates for comparing designs, not a full detector simulation.
+
 ## Data files
 
 - [data/designs.json](/Users/shawntimothy/evoq-nu/data/designs.json) powers the explorer page and sample results.
@@ -80,6 +102,7 @@ These commands should pass locally:
 npm run lint
 npm run typecheck
 npm run build
+npm test
 ```
 
 ## Deploying

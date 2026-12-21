@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { EcosystemDiagram } from "@/components/ecosystem/ecosystem-diagram";
+import { PhysicsPanel } from "@/components/ecosystem/physics-panel";
 import { LifecycleTimeline } from "@/components/ecosystem/lifecycle-timeline";
 import { ScoreBadges } from "@/components/ecosystem/score-badges";
 import { SpeciesCard } from "@/components/ecosystem/species-card";
@@ -85,6 +86,14 @@ export function ResultsComposer({ design }: { design: DetectorEcosystem }) {
       >
         <EcosystemDiagram design={design} />
         <ScoreBadges scores={design.scores} />
+      </motion.div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 18 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.45, ease: "easeOut", delay: 0.08 }}
+      >
+        <PhysicsPanel input={design.input} />
       </motion.div>
 
       <motion.section
