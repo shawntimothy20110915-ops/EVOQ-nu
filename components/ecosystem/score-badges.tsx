@@ -11,21 +11,21 @@ const scoreLabels: Array<keyof ScoreProfile> = [
 export function ScoreBadges({ scores }: { scores: ScoreProfile }) {
   return (
     <section className="panel p-7">
-      <p className="eyebrow">Scoreboard</p>
-      <h2 className="mt-3 text-2xl font-semibold text-white">
-        Detector product profile
+      <p className="eyebrow">Scores</p>
+      <h2 className="mt-3 text-2xl font-semibold text-slate-900">
+        Design scores
       </h2>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
         {scoreLabels.map((label) => (
           <article key={label} className="soft-panel p-5">
             <p className="scientific-label">{label.replaceAll("_", " ")}</p>
-            <p className="mt-4 font-display text-4xl text-white">
+            <p className="mt-4 font-display text-4xl text-slate-900">
               {scores[label]}
             </p>
-            <div className="mt-4 h-2 rounded-full bg-white/8">
+            <div className="mt-4 h-2 rounded-full bg-stone-200">
               <div
-                className="h-2 rounded-full bg-gradient-to-r from-cyan-200 to-sky-500"
+                className="h-2 rounded-full bg-gradient-to-r from-teal-400 to-teal-700"
                 style={{ width: `${scores[label]}%` }}
               />
             </div>

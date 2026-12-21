@@ -15,13 +15,10 @@ export default function ExplorerPage() {
       <section className="space-y-5">
         <p className="eyebrow">Explorer</p>
         <h1 className="section-title max-w-4xl">
-          A curated library of premium detector concepts for review, teaching,
-          and design comparison.
+          Example designs
         </h1>
-        <p className="max-w-3xl text-base leading-8 text-slate-300/78">
-          These seeded ecosystems come from <code>data/designs.json</code> and
-          keep the product useful for exploration before you generate a fresh
-          concept.
+        <p className="max-w-3xl text-base leading-8 text-slate-600">
+          Fifty saved designs. Open any one to see its layers, build plan and physics check.
         </p>
       </section>
 

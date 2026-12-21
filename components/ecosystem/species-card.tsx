@@ -11,16 +11,16 @@ export function SpeciesCard({ species }: { species: DetectorSpecies }) {
       <div className="flex items-start justify-between gap-4">
         <div>
           <p className="scientific-label">Species</p>
-          <h3 className="mt-3 text-xl font-semibold text-white">
+          <h3 className="mt-3 text-xl font-semibold text-slate-900">
             {species.name}
           </h3>
         </div>
         <span className="metric-chip">{topBadge}</span>
       </div>
 
-      <p className="mt-4 text-sm leading-7 text-slate-300/80">{species.role}</p>
+      <p className="mt-4 text-sm leading-7 text-slate-600">{species.role}</p>
 
-      <dl className="mt-6 grid gap-4 text-sm text-slate-300/78">
+      <dl className="mt-6 grid gap-4 text-sm text-slate-600">
         <div>
           <dt className="scientific-label">{signatureLabel}</dt>
           <dd className="mt-2">{signatureValue}</dd>

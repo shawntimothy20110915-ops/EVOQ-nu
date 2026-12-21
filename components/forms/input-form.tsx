@@ -204,7 +204,7 @@ export function InputForm() {
           <div className="mt-4 space-y-4">
             <div className="flex items-center justify-between gap-3">
               <span className="metric-chip">{formState.novelty_priority}/100</span>
-              <span className="text-sm text-cyan-100/82">
+              <span className="text-sm text-teal-800">
                 {getNoveltyDescriptor(formState.novelty_priority)}
               </span>
             </div>
@@ -219,7 +219,7 @@ export function InputForm() {
               }
               className="w-full accent-cyan-300"
             />
-            <div className="flex items-center justify-between text-xs text-slate-400">
+            <div className="flex items-center justify-between text-xs text-slate-500">
               <span>0</span>
               <span>25</span>
               <span>50</span>
@@ -230,14 +230,13 @@ export function InputForm() {
         </label>
 
         {status === "loading" ? (
-          <div className="rounded-2xl border border-cyan-300/30 bg-cyan-300/8 px-4 py-3 text-sm text-cyan-50">
-            Generating ecosystem through the private analysis layer. The
-            result is being prepared for the next view now.
+          <div className="rounded-2xl border border-teal-200 bg-teal-50 px-4 py-3 text-sm text-teal-800">
+            Building your design and running the physics check…
           </div>
         ) : null}
 
         {status === "success" ? (
-          <div className="rounded-2xl border border-emerald-300/30 bg-emerald-300/8 px-4 py-3 text-sm text-emerald-50">
+          <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
             Ecosystem received successfully. Opening the results view now.
           </div>
         ) : null}
@@ -249,9 +248,8 @@ export function InputForm() {
         ) : null}
 
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-xl text-sm leading-7 text-slate-400">
-            Requests are routed through a private server endpoint so sensitive
-            infrastructure details stay out of the browser.
+          <p className="max-w-xl text-sm leading-7 text-slate-500">
+            Takes a few seconds. Results open on the next page.
           </p>
           <button
             type="submit"
@@ -259,10 +257,10 @@ export function InputForm() {
             className="button-primary cursor-pointer justify-center disabled:cursor-not-allowed disabled:opacity-65"
           >
             {status === "loading"
-              ? "Generating ecosystem..."
+              ? "Working…"
               : status === "success"
                 ? "Ecosystem ready"
-                : "Generate ecosystem"}
+                : "Design detector"}
           </button>
         </div>
       </motion.form>
@@ -279,17 +277,17 @@ export function InputForm() {
             {formatMediumLabel(formState.medium)} lattice tuned for{" "}
             {formatPhysicsGoalLabel(formState.physics_goal)}
           </h2>
-          <p className="text-sm leading-7 text-slate-300/78">
+          <p className="text-sm leading-7 text-slate-600">
             The selected brief biases the returned ecosystem toward{" "}
-            <span className="text-white">
+            <span className="text-slate-900">
               {formatEnergyBandLabel(formState.energy_band)}
             </span>{" "}
             sensing, a{" "}
-            <span className="text-white">
+            <span className="text-slate-900">
               {formatBudgetLabel(formState.budget)}
             </span>{" "}
             deployment posture, and a novelty pressure of{" "}
-            <span className="text-white">{formState.novelty_priority}/100</span>.
+            <span className="text-slate-900">{formState.novelty_priority}/100</span>.
           </p>
         </div>
 
@@ -314,11 +312,11 @@ export function InputForm() {
 
         <div className="soft-panel space-y-3 p-5">
           <p className="scientific-label">Expected output sections</p>
-          <ul className="space-y-2 text-sm text-slate-300/80">
+          <ul className="space-y-2 text-sm text-slate-600">
             <li>Title and summary narrative</li>
             <li>Subsystem species cards</li>
             <li>Morph modes and lifecycle roadmap</li>
-            <li>Scoreboard plus explicit tradeoffs</li>
+            <li>Scores plus explicit tradeoffs</li>
           </ul>
         </div>
       </motion.aside>
@@ -330,7 +328,7 @@ function PreviewCard({ label, value }: { label: string; value: string }) {
   return (
     <article className="soft-panel p-5">
       <p className="scientific-label">{label}</p>
-      <p className="mt-3 text-lg font-semibold capitalize text-white">{value}</p>
+      <p className="mt-3 text-lg font-semibold capitalize text-slate-900">{value}</p>
     </article>
   );
 }

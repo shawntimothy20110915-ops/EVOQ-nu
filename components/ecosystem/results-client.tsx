@@ -29,7 +29,7 @@ export function ResultsClient({
         <h1 className="section-title max-w-2xl">
           This ecosystem is not in local storage or the seeded explorer library.
         </h1>
-        <p className="max-w-2xl text-base leading-8 text-slate-300/78">
+        <p className="max-w-2xl text-base leading-8 text-slate-600">
           Generate a new design or open one of the bundled examples to inspect
           the full results experience.
         </p>

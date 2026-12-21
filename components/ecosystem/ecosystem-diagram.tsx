@@ -10,8 +10,8 @@ export function EcosystemDiagram({ design }: { design: DetectorEcosystem }) {
       <div className="flex items-center justify-between gap-4">
         <div>
           <p className="eyebrow">Ecosystem Diagram</p>
-          <h2 className="mt-3 text-2xl font-semibold text-white">
-            Species constellation
+          <h2 className="mt-3 text-2xl font-semibold text-slate-900">
+            Layout
           </h2>
         </div>
         <span className="metric-chip">{formatMediumLabel(design.input.medium)}</span>
@@ -22,22 +22,22 @@ export function EcosystemDiagram({ design }: { design: DetectorEcosystem }) {
           {design.species.slice(0, 2).map((species) => (
             <article key={species.name} className="soft-panel p-4">
               <p className="scientific-label">{species.material}</p>
-              <h3 className="mt-2 text-lg font-semibold text-white">
+              <h3 className="mt-2 text-lg font-semibold text-slate-900">
                 {species.name}
               </h3>
-              <p className="mt-2 text-sm leading-6 text-slate-300/75">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 {species.signature}
               </p>
             </article>
           ))}
         </div>
 
-        <div className="relative mx-auto flex h-52 w-52 items-center justify-center rounded-full border border-cyan-300/22 bg-[radial-gradient(circle_at_center,rgba(114,230,255,0.2),rgba(4,8,22,0.35)_55%,transparent_70%)]">
-          <div className="absolute inset-4 rounded-full border border-white/10" />
-          <div className="absolute inset-10 rounded-full border border-cyan-300/14" />
+        <div className="relative mx-auto flex h-52 w-52 items-center justify-center rounded-full border border-teal-200 bg-teal-50">
+          <div className="absolute inset-4 rounded-full border border-stone-200" />
+          <div className="absolute inset-10 rounded-full border border-teal-200" />
           <div className="soft-panel flex size-30 flex-col items-center justify-center rounded-full text-center">
             <p className="scientific-label">Core mission</p>
-            <p className="mt-3 px-4 text-lg font-semibold text-white">
+            <p className="mt-3 px-4 text-lg font-semibold text-slate-900">
               {formatPhysicsGoalLabel(design.input.physics_goal)}
             </p>
           </div>
@@ -47,10 +47,10 @@ export function EcosystemDiagram({ design }: { design: DetectorEcosystem }) {
           {design.species.slice(2).map((species) => (
             <article key={species.name} className="soft-panel p-4">
               <p className="scientific-label">{species.operating_window}</p>
-              <h3 className="mt-2 text-lg font-semibold text-white">
+              <h3 className="mt-2 text-lg font-semibold text-slate-900">
                 {species.name}
               </h3>
-              <p className="mt-2 text-sm leading-6 text-slate-300/75">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 {species.advantage}
               </p>
             </article>

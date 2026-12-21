@@ -16,10 +16,10 @@ export function TeacherSummary() {
             <div className="grid gap-4">
               {section.points.map((point) => (
                 <article key={point.title} className="soft-panel p-5">
-                  <h3 className="text-lg font-semibold text-white">
+                  <h3 className="text-lg font-semibold text-slate-900">
                     {point.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-7 text-slate-300/78">
+                  <p className="mt-3 text-sm leading-7 text-slate-600">
                     {point.copy}
                   </p>
                 </article>

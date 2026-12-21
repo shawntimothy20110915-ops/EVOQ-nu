@@ -148,9 +148,9 @@ export const teacherSections = [
           "Instead of dumping a blob of generated prose, EVOQ-ν decomposes the design into species, morph modes, and lifecycle phases. That gives users a much faster path to understanding what the system is trying to do.",
       },
       {
-        title: "It supports premium scientific storytelling",
+        title: "It makes designs easy to compare",
         copy:
-          "The detector reads like an advanced product or mission system, not a generic text response. That is useful for demos, fundraising, internal reviews, and collaborator onboarding.",
+          "Every design uses the same sections and the same physics check, so two ideas can be compared side by side.",
       },
     ],
   },
